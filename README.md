@@ -6,9 +6,14 @@
   <img data-importer="image" height="170" src="https://i.pinimg.com/originals/8b/4e/92/8b4e9278b087d5d1caa271a0a4215221.gif"  />
 </div>
 
-<p data-importer="text" align="left">I'm a Back-end Devloper!</p>
+<p data-importer="text" align="left">Hi, I'm João
+Back-end Developer transitioning into Cybersecurity</p>
 
-<p data-importer="text" align="left">✨ Building robust backends since <b>2023</b><br>📚 Currently diving into <b>Microservices & Cloud Architecture</b><br>🎯 Goals: <b>Master DevOps & Scalable APIs</b><br>🎲 Passion: <b>Java & Spring Boot</b></p>
+<p data-importer="text" align="left">
+- Building back-end applications with Java & Spring Boot since 2023
+- Currently studying networking and security operations with Cisco
+- Goal: start my career in Cybersecurity, focusing on Blue Team / SOC
+- Network and security labs pinned below</b></p>
 
 <h2 data-importer="text" align="center">SKILLS</h2>
 
