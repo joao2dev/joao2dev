@@ -10,9 +10,9 @@
 Back-end Developer transitioning into Cybersecurity</p>
 
 <p data-importer="text" align="left">
-- Building back-end applications with Java & Spring Boot since 2023
-- Currently studying networking and security operations with Cisco
-- Goal: start my career in Cybersecurity, focusing on Blue Team / SOC
+- Building back-end applications with Java & Spring Boot since 2023<br>
+- Currently studying networking and security operations with Cisco<br>
+- Goal: start my career in Cybersecurity, focusing on Blue Team / SOC<br>
 - Network and security labs pinned below</b></p>
 
 <h2 data-importer="text" align="center">SKILLS</h2>
